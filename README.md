@@ -1,30 +1,32 @@
 # Gonçalo Silveira Chaves
 
-**Gameplay programming · Web development · Porto, Portugal**
+**Game development & web development · Porto, Portugal**
 
-I got into programming through games. I studied Game Design and Digital Animation and later took up web development. I'm now in the final year of my Web Technologies and Development degree at FMAD, Universidade Técnica do Porto.
+[Games on itch.io](https://laxingo.itch.io/) · [LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-chaves) · [Email](mailto:goncalosilchaaves@gmail.com)
 
-What I enjoy most is taking a game mechanic from an idea to something I can play, test and refine. I work with Unity and Godot, and I also build web applications with Vue and Node.js. One project brought those interests together in a browser game.
+I studied Game Design and Digital Animation and I'm now in the final year of my Web Technologies and Development degree at FMAD, Universidade Técnica do Porto.
 
-## Featured game · Full Stack Tower
+I enjoy the whole process of making a game, from coming up with the idea and deciding how it should play to writing the code and testing it. I've worked on games with Unity, Godot and Phaser, and I also build web applications with Vue and Node.js.
 
-What would a web application look like if you could walk inside it? In **Full Stack Tower**, each floor of a building represents a different part of a web application. Customers arrive with requests, queues build up, and the player decides what to upgrade next.
+I'm looking for a **curricular internship in game development starting in February 2027**.
 
-A teammate and I built the first version during a 24-hour game jam using **Phaser 3, TypeScript and Vite**.
+## Full Stack Tower
 
-[Play Full Stack Tower on itch.io](URL_DO_JOGO) · [View source code on GitHub](https://github.com/Laxingo/full-stack-tower)
+A teammate and I built the first version of **Full Stack Tower** during a 24-hour game jam. It's a browser game where you run a shop that works like a web application. Customers queue at the front end, their requests travel between floors, and you decide where to spend the money they bring in.
 
-## More projects
+Built with **Phaser 3, TypeScript and Vite**.
 
-| Project | About | Built with |
+**[Play in your browser →](https://laxingo.itch.io/full-stack-tower)** · [Source code](https://github.com/Laxingo/full-stack-tower)
+
+## More games
+
+| Game | What you play | Links |
 | --- | --- | --- |
-| [HeartLess](https://github.com/Laxingo/HeartLess) | One of my game development projects in Unity. | Unity · C# |
-| [Jungle Tale](https://github.com/Laxingo/Jungle-Tale) | A second Unity game from my game development portfolio. | Unity · C# |
-| [UrbanEye](https://github.com/Laxingo/UrbanEye) | A web application where I worked with a Node.js backend and a relational database. | Node.js · Sequelize · MySQL |
-| [Slumbr](https://github.com/Laxingo/slumbr) | A sleep tracker that turns daily logs into charts so users can see how their sleep changes over time. | Vue 3 · Pinia · Vite |
+| **Heartless** | A 2.5D adventure about a robot searching for a replacement heart. Choosing whether to free the creatures you meet changes the world around you. | [Windows build](https://laxingo.itch.io/heartless) · [Code](https://github.com/Laxingo/HeartLess) |
+| **Jungle Tale** | A side-scrolling puzzle adventure. Explore as Caju, a young lizard, and piece together a lost manuscript to solve the Turtle Wizard's final riddle. | [Windows build](https://laxingo.itch.io/jungle-tale) · [Code](https://github.com/Laxingo/Jungle-Tale) |
+| **Cyber Circus** | A Godot slot game set in a neon circus, with animated symbols and sound cues timed to each spin. | [Windows build](https://laxingo.itch.io/cyber-circus) · [Code](https://github.com/Laxingo/Cyber-Circus) |
 
-## Get in touch
+## Web development
 
-I'm looking for a **curricular internship in game development** for the second semester of 2026–2027.
-
-[LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-chaves-43b43130b/) · [Email](mailto:goncalosilchaaves@gmail.com)
+- **[UrbanEye](https://github.com/Laxingo/UrbanEye)** — A full-stack project with a Vue frontend and a Node.js backend using Sequelize and MySQL.
+- **[Slumbr](https://github.com/Laxingo/slumbr)** — A sleep tracker built with Vue 3, Pinia and Vite. Users can log their sleep and explore patterns over time.
